@@ -1,0 +1,13 @@
+<idea-plugin>
+  <id>local.keystroke-hud</id>
+  <name>Keystroke HUD</name>
+  <version>0.1.5</version>
+  <vendor>local</vendor>
+  <description><![CDATA[Shows the available second strokes in a HUD while the IDE waits for the second stroke of a shortcut.]]></description>
+  <idea-version since-build="263" until-build="263.*"/>
+  <depends>com.intellij.modules.platform</depends>
+  <applicationListeners>
+    <listener class="hud.HudStarter$OnStart" topic="com.intellij.ide.AppLifecycleListener"/>
+    <listener class="hud.HudStarter$OnLoad" topic="com.intellij.ide.plugins.DynamicPluginListener"/>
+  </applicationListeners>
+</idea-plugin>
